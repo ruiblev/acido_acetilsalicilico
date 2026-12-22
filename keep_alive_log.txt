@@ -2,8 +2,6 @@
 # Este ficheiro é atualizado automaticamente pelo GitHub Actions
 # para manter a app Streamlit sempre ativa.
 
-[2026-12-10 02:10:59 UTC] ✅ App ativa - ping automático
-[2026-12-10 02:11:30 UTC] ✅ App ativa - ping automático
 [2026-12-10 07:13:00 UTC] ✅ App ativa - ping automático
 [2026-12-10 07:13:32 UTC] ✅ App ativa - ping automático
 [2026-12-10 12:46:09 UTC] ✅ App ativa - ping automático
@@ -102,3 +100,5 @@
 [2026-12-21 20:42:49 UTC] ✅ App ativa - ping automático
 [2026-12-21 23:54:00 UTC] ✅ App ativa - ping automático
 [2026-12-21 23:54:31 UTC] ✅ App ativa - ping automático
+[2026-12-22 05:22:23 UTC] ✅ App ativa - ping automático
+[2026-12-22 05:22:55 UTC] ✅ App ativa - ping automático
